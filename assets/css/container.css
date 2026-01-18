@@ -1,0 +1,87 @@
+.estatico{
+    width: 1000px;
+    margin-bottom: 100px;
+}
+.a{
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: orange;
+}
+
+.img-1{
+    width: 800px;
+
+} 
+
+.parte-1{
+    display: inline;
+    margin-bottom: 100px;
+}
+
+
+
+.elastico{
+    width: 60%;
+}
+.img-2{
+    width: 50%;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.parte-2{
+    display: block;
+}
+
+
+
+
+
+/* css de parte 3 */
+.parte-3 h2{
+    position: static;
+    margin: 30px 10;
+    left: 300px;/*si esto está despues del margin lo elimina*/
+    /* margin 30px 0; */
+
+}
+.img-3{
+    margin-bottom: 1000px;
+    background-image: url("../img/box\ resaltado.png");
+    background-size: cover;
+    width: 50%;
+    height: 400px;
+}
+
+.flecha-relativa{
+    background-color: rgba(0, 0, 0, 0.384);
+    width: fit-content;
+    color: aliceblue;
+    position: relative;
+    left: 55%;
+    top: 250px;
+}
+
+.flecha-float{
+    background-color: rgba(0, 0, 0, 0.384);
+    width: fit-content;
+    color: aliceblue;
+    margin-top: 250px;
+    margin-left: 50px;
+    float:left;
+}
+.btn-left{
+    position: fixed;
+    left: 0;
+    bottom: 45vh;
+    background-color: black;
+    color:aliceblue
+}
+
+
+.barra-bottom{
+    position: sticky;
+    bottom: 0;
+    padding: 25px 0;
+    background-color: black;
+    color: aliceblue;
+}
